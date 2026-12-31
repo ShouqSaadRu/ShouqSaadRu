@@ -1,22 +1,10 @@
-## Hi there 👋
+# Hi there 👋
 
 
 
 Software Engineering graduate passionate about building reliable data pipelines, scalable data architectures, and cloud-based data platforms.
 
 Currently working as a Data Engineer, building and maintaining ETL/ELT workflows, data warehouse solutions, and data integrations.
-
----
-
-## About Me
-
-- B.Sc. in Software Engineering — King Saud University.
-- Data Engineer at SMSA Express.
-- Interested in Cloud Computing, Big Data, and Data Architecture.
-- Experienced in building ETL pipelines, data migrations, and incremental data processing.
-- Always exploring new technologies
-
----
 
 ## Featured Projects
 
@@ -101,9 +89,9 @@ Tools: Power BI, DAX, Power Query
 
 ## Certifications
 
-- Google Cloud Professional Data Engineer
-- Databricks Certified Data Engineer Associate
-- Certified Data Management Professional (CDMP)
+- [Google Cloud Professional Data Engineer](https://www.credly.com/badges/dcdd707d-3a2d-4e4b-ad20-f2bcab5763e2/public_url) 
+- [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/73490a82-cafe-4868-8f34-6760c27daf59#acc.cYMCLifU)
+- [Certified Data Management Professional (CDMP)](https://certificates.cdmp.info/f13e0d45-f11b-4c3e-be61-04950dc8f8fa#acc.idWRpY5H)
 - AI Application Engineering
 
 ---
