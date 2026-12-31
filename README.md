@@ -45,21 +45,6 @@ An API-driven flight data engineering platform built using the OpenSky Network A
           (Interactive Dashboards)
 ```
 
-
-Key Features
-
-Automated API data ingestion.
-
-Apache Airflow workflow orchestration.
-
-Bronze–Silver–Gold data architecture.
-
-Data cleaning and transformation.
-
-Analytical fact and dimension modeling.
-
-Flight operations dashboards.
-
 Technologies: Python, Apache Airflow, PostgreSQL, Docker, SQL, OpenSky API, Power BI.
 
 [View Repository](https://github.com/ShouqSaadRu/flight-ops-airflow)
@@ -98,21 +83,6 @@ A cloud-based banking data engineering platform demonstrating batch ingestion, d
               |
       Analytical Datasets
 ```
-Key Features
-
-Batch ingestion using Apache Beam and Dataflow.
-
-Incremental extraction using watermark metadata.
-
-Distributed processing using PySpark and Dataproc.
-
-Bronze–Silver–Gold analytical architecture in BigQuery.
-
-Event-driven streaming using Pub/Sub and Dataflow.
-
-Workflow orchestration using Cloud Composer.
-
-Automated deployment using Cloud Build.
 
 Technologies: Google Cloud, Python, Apache Airflow, Apache Beam, Dataflow, Dataproc, Cloud Storage, Pub/Sub, Cloud SQL, BigQuery.
 
