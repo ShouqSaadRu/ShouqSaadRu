@@ -96,7 +96,7 @@ An interactive financial analytics dashboard built using Power BI.
 
 ![Finance Analysis Demo](assets/power-bi/finance-analysis/demo.gif)
 
-**Tools:** Power BI, DAX, Power Query
+Tools: Power BI, DAX, Power Query
 ---
 
 ## Certifications
