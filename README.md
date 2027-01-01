@@ -66,4 +66,4 @@ Tools: Power BI, DAX, Power Query
 
 ## Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/in/shouq-alrumaiah)
+- [LinkedIn](https://www.linkedin.com/in/shouq-alrumaih/)
