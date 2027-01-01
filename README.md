@@ -15,22 +15,9 @@ An API-driven flight data engineering platform built using the OpenSky Network A
 #### Architecture
 
 ```text
-             OpenSky Network API
-                      |
-             Apache Airflow
-                      |
-               Bronze Layer
-             (Raw JSON Data)
-                      |
-               Silver Layer
-          (Cleaned & Transformed)
-                      |
-                Gold Layer
-                      |
-                PostgreSQL
-                      |
-                 Power BI
-          (Interactive Dashboards)
+OpenSky API → Apache Airflow → Bronze Layer → Silver Layer → Gold Layer → PostgreSQL → Power BI
+      (Orchestration)   (Raw JSON)    (Cleaned &       (Analytics)              (Dashboards)
+                                        Transformed)
 ```
 
 Technologies: Python, Apache Airflow, PostgreSQL, Docker, SQL, OpenSky API, Power BI.
@@ -45,31 +32,11 @@ A cloud-based banking data engineering platform demonstrating batch ingestion, d
 #### Architecture
 
 ```
-                 Google Cloud Platform
-                          |
-                  Cloud Composer
-                   (Apache Airflow)
-                          |
-              +-----------+-----------+
-              |                       |
-         Batch Pipeline        Streaming Pipeline
-              |                       |
-           Cloud SQL              Python Producer
-              |                       |
-       Dataflow (Beam)              Pub/Sub
-              |                       |
-        Cloud Storage          Dataflow (Beam)
-          (Parquet)                   |
-              |                   BigQuery
-       Dataproc (PySpark)       (Streaming Bronze)
-              |
-       BigQuery Bronze
-              |
-       BigQuery Silver
-              |
-        BigQuery Gold
-              |
-      Analytical Datasets
+Cloud Composer (Airflow)
+|
+-→ BATCH: Cloud SQL → Dataflow (Beam) → Cloud Storage → Dataproc (PySpark) → BigQuery Bronze → Silver → Gold
+|
+-→ STREAMING: Python Producer → Pub/Sub → Dataflow (Beam) → BigQuery Bronze
 ```
 
 Technologies: Google Cloud, Python, Apache Airflow, Apache Beam, Dataflow, Dataproc, Cloud Storage, Pub/Sub, Cloud SQL, BigQuery.
